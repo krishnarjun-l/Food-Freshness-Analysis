@@ -49,38 +49,12 @@ Update the dataset path at the top of the notebook to point to wherever you plac
 
 Evaluation includes accuracy/loss metrics, confusion matrices, ROC curves with AUC, and precision/recall/F1, plus side-by-side model comparison.
 
-| Artifact | File |
-|---|---|
-| Pipeline diagram | `results/pipeline_diagram.png` |
-| Confusion matrices | `results/confusion_matrices.png` |
-| ROC curves | `results/roc_curve.png` |
-| Sample predictions | `results/sample_predictions.png` |
-
-![Pipeline diagram](results/pipeline_diagram.png)
-
-![Confusion matrices](results/confusion_matrices.png)
-
-![ROC curves](results/roc_curve.png)
 
 ## Repository structure
 
 ```
-.
-├── notebooks/
-│   └── food_freshness_analysis.ipynb   # End-to-end notebook: data prep, EDA, training, evaluation
-├── results/
-│   ├── pipeline_diagram.png
-│   ├── confusion_matrices.png
-│   ├── roc_curve.png
-│   └── sample_predictions.png
-├── reports/
-│   ├── Project_Proposal.docx
-│   ├── Project_Final_Paper.pdf
-│   ├── Final_Report.pdf
-│   ├── Evaluation_Report.pdf
-│   ├── Project_Presentation.pdf
-│   ├── Presentation_Long.pptx
-│   └── Presentation_Short.pptx
+├── food_freshness_analysis.ipynb
+├── Final_Report.pdf
 ├── requirements.txt
 └── README.md
 ```
