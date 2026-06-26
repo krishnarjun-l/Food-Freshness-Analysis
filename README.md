@@ -61,35 +61,6 @@ Evaluation includes accuracy/loss metrics, confusion matrices, ROC curves with A
 
 > **Note:** Trained model weights (`.keras` files, hundreds of MB) are not included in the repo because they exceed GitHub's file-size limits. Re-run the notebook to regenerate them, or host them via [Git LFS](https://git-lfs.com/) or a release if you need to distribute them.
 
-## Getting started
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/<your-username>/Food-Freshness-Analysis.git
-   cd Food-Freshness-Analysis
-   ```
-
-2. (Recommended) Create and activate a virtual environment:
-
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate      # On Windows: .venv\Scripts\activate
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Download the dataset (see [Dataset](#dataset)) and update the dataset path in the notebook.
-
-5. Open the notebook. For GPU acceleration, running it in **Google Colab** with a T4 runtime is recommended:
-
-   ```bash
-   jupyter notebook notebooks/food_freshness_analysis.ipynb
-   ```
 
 ## Requirements
 
