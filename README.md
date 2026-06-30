@@ -2,7 +2,7 @@
 
 Deep-learning image classification that labels fruits and vegetables as **fresh** or **rotten** using convolutional neural networks. The system provides automated produce quality assessment through computer vision.
 
-This was a course project for CSC 381/481 (Introduction to Image Processing).
+This was a course project for CSC 481 (Introduction to Image Processing).
 
 ## Overview
 
